@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chidex - Frontend Developer & Custom Shoe Maker</title>
+    <meta name="description" content="Professional frontend developer creating beautiful websites and custom handmade footwear. Web development and shoe crafting services.">
+    <meta name="keywords" content="frontend developer, custom shoes, web development, handmade footwear, HTML, CSS, JavaScript, React">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chidex - Frontend Developer & Custom Shoe Maker">
+    <meta property="og:description" content="Professional frontend developer creating beautiful websites and custom handmade footwear.">
+    <meta property="og:image" content="./images/hero-image.jpg">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+    <header>
+        <!-- Navigation -->
+         <div class="wrapper">
+            <nav id="navbar">
+                <div class="logo">
+                    <!-- logo -->
+                    <a href="#home" class="text-2xl font-bold text-gradient"> 
+                        <svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4f341c;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#ffa500;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00ffff;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#ffd700;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#ffa500;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#ffd700;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="whiteGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#f9fafb;stop-opacity:1" />
+                                </linearGradient>
+                                <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+                                <feDropShadow dx="3" dy="5" stdDeviation="4" flood-color="#4f341c" flood-opacity="0.3"/>
+                                </filter>
+                                <filter id="innerGlow" x="-50%" y="-50%" width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                                </filter>
+                            </defs>
+                            <rect x="0" y="0" width="500" height="220" fill="#fefcf6" rx="10"/>
+                            <circle cx="100" cy="110" r="70" fill="url(#primaryGradient)" opacity="0.08"/>
+                            <circle cx="400" cy="50" r="30" fill="url(#accentGradient)" opacity="0.06"/>
+                            <circle cx="420" cy="170" r="25" fill="#ffa500" opacity="0.05"/>
+                            <circle cx="100" cy="110" r="60" fill="url(#primaryGradient)" filter="url(#dropShadow)"/>
+                            <circle cx="100" cy="110" r="55" fill="none" stroke="url(#accentGradient)" stroke-width="2" opacity="0.4"/>
+                            <g transform="translate(100, 110)">
+                                <path d="M-25 -15 Q-35 -15 -35 0 Q-35 15 -25 15 Q-15 15 -15 5" 
+                                    stroke="url(#whiteGradient)" stroke-width="7" fill="none" 
+                                    stroke-linecap="round" filter="url(#innerGlow)"/>
+                                <circle cx="-30" cy="0" r="3" fill="#ffd700" opacity="0.9"/>
+                                <path d="M5 -15 Q-5 -15 -5 0 Q-5 15 5 15 Q15 15 15 5" 
+                                    stroke="url(#whiteGradient)" stroke-width="7" fill="none" 
+                                    stroke-linecap="round" filter="url(#innerGlow)"/>
+                                <circle cx="0" cy="0" r="3" fill="#ffd700" opacity="0.9"/>
+                                <line x1="-15" y1="0" x2="-5" y2="0" stroke="#00ffff" 
+                                    stroke-width="3" opacity="0.8" stroke-linecap="round"/>
+                            </g>
+                            <g stroke="url(#accentGradient)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8">
+                                <path d="M70 85 L65 90 L70 95"/>
+                                <path d="M130 85 L135 90 L130 95"/>
+                                <path d="M75 75 Q70 75 70 80 Q70 85 75 85"/>
+                                <path d="M125 75 Q130 75 130 80 Q130 85 125 85"/>
+                            </g>
+                            <g fill="#00ffff" opacity="0.7">
+                                <circle cx="85" cy="80" r="2"/>
+                                <circle cx="115" cy="80" r="2"/>
+                                <line x1="85" y1="82" x2="100" y2="90" stroke="#00ffff" stroke-width="1.5" opacity="0.6"/>
+                                <line x1="115" y1="82" x2="100" y2="90" stroke="#00ffff" stroke-width="1.5" opacity="0.6"/>
+                            </g>
+                            <g transform="translate(100, 145)">
+                                <path d="M-20 -4 Q-10 -8 20 -4 Q25 0 20 5 Q10 9 -15 7 Q-25 3 -20 -1 Z" fill="url(#whiteGradient)" stroke="#4f341c" stroke-width="1.5" opacity="0.9"/>
+                                <ellipse cx="0" cy="6" rx="22" ry="3" fill="#ffa500" opacity="0.8"/>
+                                <ellipse cx="5" cy="0" rx="3" ry="2" fill="#ffd700" opacity="0.9"/>
+                                <line x1="-12" y1="2" x2="12" y2="2" stroke="#4f341c" stroke-width="1" opacity="0.6"/>
+                                <line x1="-8" y1="-2" x2="8" y2="-2" stroke="#4f341c" stroke-width="0.8" opacity="0.4"/>
+                                <line x1="-10" y1="4" x2="10" y2="4" stroke="#4f341c" stroke-width="0.8" opacity="0.4"/>
+                                <circle cx="-15" cy="2" r="0.8" fill="#ffd700" opacity="0.7"/>
+                                <circle cx="-5" cy="2" r="0.8" fill="#ffd700" opacity="0.7"/>
+                                <circle cx="5" cy="2" r="0.8" fill="#ffd700" opacity="0.7"/>
+                                <circle cx="15" cy="2" r="0.8" fill="#ffd700" opacity="0.7"/>
+                            </g>
+                            <g fill="#00ffff" opacity="0.6">
+                                <rect x="65" y="105" width="3" height="3" rx="0.5"/>
+                                <rect x="65" y="110" width="3" height="3" rx="0.5"/>
+                                <rect x="132" y="105" width="3" height="3" rx="0.5"/>
+                                <rect x="132" y="110" width="3" height="3" rx="0.5"/>
+                            </g>
+                            <text x="190" y="85" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#4f341c">
+                                CHIDEX
+                            </text>
+                            <text x="190" y="115" font-family="Georgia, serif" font-size="28" font-weight="600" fill="url(#textGradient)">COLLECTIONS</text>
+                            <text x="190" y="145" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" fill="#4f341c">Professional frontend Development
+                            </text>
+                            <text x="190" y="165" font-family="Arial, Helvetica, sans-serif" 
+                                    font-size="16" font-weight="500" fill="#4f341c">
+                                Premium Handcrafted Leather Footwear
+                            </text>
+                            <rect x="190" y="153" width="25" height="2" fill="url(#accentGradient)" rx="1" opacity="0.8"/>
+                            <g transform="translate(450, 100)">
+                                <path d="M-15 -10 L-20 -5 L-20 5 L-15 10" stroke="#00ffff" stroke-width="2.5" fill="none" opacity="0.8"/>
+                                <path d="M15 -10 L20 -5 L20 5 L15 10" stroke="#00ffff" stroke-width="2.5" fill="none" opacity="0.8"/>->
+                                <line x1="-5" y1="-15" x2="5" y2="15" stroke="#ffa500" stroke-width="2" opacity="0.8"/>
+                                <circle cx="5" cy="15" r="2" fill="#ffd700" opacity="0.8"/>
+                            </g>
+                            <g fill="#ffa500" opacity="0.5">
+                                <circle cx="420" cy="70" r="2.5"/>
+                                <circle cx="435" cy="80" r="2"/>
+                                <circle cx="405" cy="85" r="2"/>
+                            </g>
+                            
+                            <g fill="#00ffff" opacity="0.4">
+                                <circle cx="440" cy="140" r="2"/>
+                                <circle cx="425" cy="150" r="1.5"/>
+                                <circle cx="435" cy="160" r="2"/>
+                            </g>->
+                            <rect x="190" y="185" width="270" height="3" fill="url(#accentGradient)" rx="1.5" opacity="0.6"/>
+                            <path d="M20 20 L35 20 M20 20 L20 35" stroke="#ffa500" stroke-width="2.5" opacity="0.4"/>
+                            <path d="M480 200 L465 200 M480 200 L480 185" stroke="#ffa500" stroke-width="2.5" opacity="0.4"/>
+                            <rect x="165" y="108" width="20" height="4" fill="url(#accentGradient)" rx="2" opacity="0.5"/>
+                        </svg>
+                    </a>                                                
+                </div>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <label for="menu-toggle" class="menu-icon">&#9776;</label>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about" >About</a></li>
+                    <li>
+                        <a href="./web.html">Web Development</a>
+                        <div class="submenu menu">
+                            <a href="#projects" >Projects</a>
+                            <a href="web.html#skills">Skills</a>
+                            <a href="web.html#services">Services</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="#">Footwear</a>
+                        <div class="submenu">
+                           <a href="#shoes">Shop Shoes</a>
+                            <a href="#custom-orders">Custom Orders</a>
+                            <a href="#process">Process</a>
+                        </div>
+                    </li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li class="cart">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m.6 5L6 8H4"></path>
+                        </svg>
+                        <span id="cart-count"></span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="wrapper">
+                <div class="hero-text">
+                    <h1>Frontend Developer & <span>Custom Shoe Maker</span></h1>
+                    <p>Creating beautiful web experiences and handcrafted footwear with passion and precision</p>
+                    <div>
+                        <a href="#projects" >View Web Projects</a>
+                        <a href="#shoes">Shop Custom Shoes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="wrapper">
+                <div class="about-text">
+                    <h2 class="title-text">About Me</h2>
+                    <p class="sub-title">
+                        I'm a passionate frontend developer and skilled shoe craftsman who believes in the power of combining technology with traditional craftsmanship. With expertise in modern web development and years of experience in handmade footwear, I bring creativity and precision to every project.
+                    </p>
+                    
+                </div>
+                <div class="about-grid">
+                    <div>
+                        <div class="about-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                            </svg>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>
+                            Specializing in modern frontend technologies including HTML, CSS, JavaScript, React, and Tailwind CSS. I create responsive, user-friendly websites that drive business growth.
+                        </p>
+                        <div class="about-skill">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                    <!-- Shoe Making -->
+                    <div>
+                        <div class="about-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"></path>
+                            </svg>
+                        </div>
+                        <h3>Custom Footwear</h3>
+                        <p>
+                            Handcrafting premium leather shoes for men, women, and unisex styles. Each pair is made with attention to detail, comfort, and durability using traditional techniques.
+                        </p>
+                        <div class="about-skill">
+                            <span>Men's Shoes</span>
+                            <span>Women's Shoes</span>
+                            <span>Custom Fit</span>
+                            <span>Handmade</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Web Projects Section -->
+        <section id="projects" class="section">
+            <div class="wrapper">
+                <div>
+                    <h2 class="title-text">Web Development Projects</h2>
+                    <p class="sub-title">Showcasing my latest web development work and technical expertise</p>
+                </div>
+                
+                <div id="projects-grid" class="projects-grid">
+                    <div>
+                        <img src="./images/project/kil1.jpg" alt="Kilimanjaro-project-image" >
+                        <div class="project-text">
+                            <h3>Kilimanjaro restaurant website</h3>
+                            <p>This restaurant website showcases the menu, ambiance, and services, allowing customers to make online reservations and providing contact and location details.</p>
+                            <a href="food-website-tau-peach.vercel.app" target="_blank">View Live →</a>
+                        </div>
+                    </div>
+                    <div>
+                        <img src="./images/project/Home Interior Designs - Google Chrome 27_06_2025 14_12_19.png" alt="chidex-interior_project-image" >
+                        <div class="project-text">
+                            <h3>Chidex Interior</h3>
+                            <p>Chidex Interiors helps people create beautiful, functional, and inspiring living spaces that reflect their personality and promote well-being.</p>
+                            <a href="https://chidex-interior.vercel.app/" target="_blank">View Live →</a>
+                        </div>
+                    </div>
+                    <!--more Projects will be loaded here -->
+                </div>
+                
+                <div class="view-more">
+                    <p>Check out for more exciting projects and contributions</p>
+                    <a href="./web-development/index.html">View More Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footwear Section -->
+        <section id="shoes" class="section">
+            <div class="wrapper">
+                <div>
+                    <h2 class="title-text">Custom Footwear Collection</h2>
+                    <p class="sub-title">Handcrafted shoes made with premium materials and traditional techniques</p>
+                </div>
+                <!-- Filter buttons -->
+                <div class="shop-btn">
+                    <button data-filter="all">
+                        All Shoes
+                    </button>
+                    <button data-filter="mens">
+                        Men's
+                    </button>
+                    <button data-filter="womens">
+                        Women's
+                    </button>
+                    <button data-filter="unisex">
+                        Unisex
+                    </button>
+                </div>
+                
+                <div id="shoes-grid">
+                    <!-- Shoes will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="wrapper">
+                <div>
+                    <h2 class="title-text">Get In Touch</h2>
+                    <p class="sub-title">Ready to start your project? Let's discuss your needs</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-item">
+                        <h3 class="contact-title">Send Message</h3>
+                        <form id="contact-form">
+                            <div>
+                                <input type="text" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div>
+                                <input type="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div>
+                                <select name="service" required>
+                                    <option value="">Select Service</option>
+                                    <option value="web-development">Web Development</option>
+                                    <option value="custom-shoes">Custom Shoes</option>
+                                    <option value="both">Both Services</option>
+                                </select>
+                            </div>
+                            <div>
+                                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" >
+                                <span id="form-text">Send Message</span>
+                                <div id="form-spinner"></div>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div>
+                        <div class="contact-item">
+                            <h3 class="contact-title">Contact Information</h3>
+                            <div>
+                                <div class="contact-info">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span>chiderannamani442@gmail.com</span>
+                                </div>
+                                <div class="contact-info">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                    </svg>
+                                    <span>+234 708 959 6250</span>
+                                </div>
+                                <div class="contact-info">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                    <span>Enugu, Nigeria</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item QuickAction">
+                            <h3 class="contact-title">Quick Actions</h3>
+                            <div class="contact-quick">
+                                <a href="#">
+                                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                                    </svg>
+                                    WhatsApp
+                                </a>
+                                <a href="tel:+2341234567890">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                    </svg>
+                                    Call Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    
+    <!-- Footer -->
+   </body>
+   </html>
